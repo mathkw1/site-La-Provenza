@@ -1,0 +1,119 @@
+.reservation {
+  background: var(--cream);
+  padding: clamp(60px, 9vw, 120px) clamp(20px, 5vw, 48px);
+}
+
+.reservation__panel {
+  max-width: 1080px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, var(--accent), #5c1f1c);
+  border-radius: 28px;
+  padding: clamp(36px, 6vw, 72px);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 40px 80px -40px rgba(90, 30, 25, 0.7);
+}
+
+.reservation__blob {
+  position: absolute;
+  top: -60px;
+  right: -40px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.reservation__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+.reservation__kicker {
+  font-family: var(--script-font);
+  font-size: 30px;
+  color: var(--gold);
+}
+
+.reservation__title {
+  font-family: var(--display-font);
+  font-size: clamp(30px, 4.4vw, 50px);
+  line-height: 1.08;
+  margin: 6px 0 18px;
+}
+
+.reservation__lead {
+  font-size: 17px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 28px;
+}
+
+.reservation__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.reservation__call {
+  background: #fff;
+  color: var(--accent) !important;
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.reservation__insta {
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 16px 28px;
+}
+
+.reservation__hours {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius);
+  padding: 26px 28px;
+}
+
+.reservation__hours h3 {
+  font-family: var(--display-font);
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: var(--gold);
+}
+
+.reservation__hours ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.reservation__hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding-bottom: 9px;
+}
+
+.reservation__hours-value {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.reservation__hours-closed {
+  border-bottom: none;
+  opacity: 0.9;
+}
+
+.reservation__hours-closed span:last-child {
+  opacity: 0.7;
+}
